@@ -1,0 +1,19 @@
+{
+    "name": "dell/workshop8",
+    "autoload": {
+        "psr-4": {
+            "Dell\\Workshop8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "RamilaKhatri",
+            "email": "ramilak373@gmail.com"
+        }
+    ],
+    "require": {
+        "illuminate/view": "^12.45",
+        "illuminate/filesystem": "^12.45",
+        "illuminate/events": "^12.45"
+    }
+}
